@@ -220,12 +220,12 @@ Reprezentativní místní karty a jejich teze:
 
 **Zjištění z místního komentáře.**
 Místní kapitoly výslovně zachycují například tyto právní otázky, námitky nebo slabá místa:
-- [Protiargument „jde o žurnalistiku chráněnou svobodou projevu" (čl. 17 LZPS). Neutralizace: ekonomicky motivované, placené komerční sdělení požívá nižší ochrany než politický/zpravodajský projev; rozhodný je objektivní propagační účinek a úplatnost (NSS 5 As 39/2007).](01-cely-zakon.md)
+- [Protiargument „jde o žurnalistiku chráněnou svobodou projevu" (čl. 17 LZPS). Neutralizace: ekonomicky motivované, placené komerční sdělení požívá nižší ochrany než politický/zpravodajský projev; rozhodný je objektivní propagační účinek a úplatnost.](01-cely-zakon.md)
 - [Protiargument „portál je jen pasivní platforma". Neutralizace: zpracoval-li a veřejně šíří obsah, je zpracovatelem i šiřitelem (§ 1 odst. 6 a 7); pasivita hostingu se posuzuje jinak než aktivní tvorba obsahu.](01-cely-zakon.md)
 - [Slabé místo: bez listinného důkazu o objednávce a úhradě je prokázání „cíle podpory podnikání" obtížné — riziko důkazní nouze leží na orgánu dozoru (s korektivem § 7b odst. 2 u nekalých praktik).](01-cely-zakon.md)
 - [Protiargument „obecní nařízení je platné, dokud není zrušeno". Neutralizace: i platné nařízení nelze aplikovat nad rámec zmocnění; správní orgán a soud posuzují soulad podzákonného předpisu se zákonem (čl. 95 Ústavy) a k překročení zmocnění přihlédnou.](01-cely-zakon.md)
 - [Protiargument „letáky jsou obecná informace, ne reklama". Neutralizace: rozhoduje propagační cíl podle § 1 odst. 2; je-li dán, nálepka aktivuje zákaz písm. c) bez ohledu na „informační" rétoriku.](01-cely-zakon.md)
-- [Slabé místo: hranice „dobrých mravů" (odst. 3) je hodnotově neurčitá; samotná vkusová výhrada nestačí — porušení musí dosáhnout intenzity zásahu do důstojnosti či veřejného pořádku (NSS 1 As 65/2009), což zvyšuje důkazní nároky.](01-cely-zakon.md)
+- [Slabé místo: hranice „dobrých mravů" (odst. 3) je hodnotově neurčitá; samotná vkusová výhrada nestačí — porušení musí dosáhnout intenzity zásahu do důstojnosti či veřejného pořádku, což zvyšuje důkazní nároky.](01-cely-zakon.md)
 - [Protiargument „spotřebitel má právo na srovnávací informaci". Neutralizace: u zdravotnických produktů převažuje ochrana před manipulací informacemi vyžadujícími odborné posouzení (informační asymetrie); zákonodárce zde právo na laickou srovnávací reklamu vědomě omezil.](01-cely-zakon.md)
 - [Protiargument „šlo jen o cenové srovnání, ne o klinické tvrzení". Neutralizace: § 2a nerozlišuje druh srovnávané vlastnosti; omezení na odborníky platí pro srovnávací reklamu na IVD jako celek.](01-cely-zakon.md)
 - [Slabé místo: hranice mezi „srovnávací" a „pouze sebepropagující" reklamou může být sporná — riziko, že implicitní srovnání („nejpřesnější na trhu") nebude posouzeno jako srovnávací; argumentačně je vhodné opřít se i o zákaz superlativů v § 5l odst. 4 písm. b).](01-cely-zakon.md)

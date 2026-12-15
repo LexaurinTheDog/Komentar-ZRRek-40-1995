@@ -52,7 +52,7 @@ ZRR definuje reklamu **funkčně**, čtyřmi kumulativními znaky:
 3. **Cíl podpory podnikatelské činnosti** — klíčový znak. ZRR se nevztahuje na nekomerční oznámení (politickou propagandu, charitativní výzvy, sociální kampaně), ledaže v sobě obsahují skrytou komerční složku. Pojem „podnikatelská činnost" se vykládá v souladu s § 420 OZ — soustavná samostatná činnost prováděná samostatně, vlastním jménem, na vlastní odpovědnost, za účelem dosažení zisku.
 4. **Předmět propagace** — spotřeba zboží, prodej, výstavba či pronájem nemovitostí, prodej práv, poskytování služeb, propagace ochranné známky.
 
-NSS v rozsudku 5 As 39/2007 (k regulaci tabákové reklamy) dovodil, že rozhodující není formální označení, nýbrž faktická schopnost sdělení podporovat odbyt — tedy **objektivní účinek**, nikoli pouze subjektivní záměr zadavatele.
+Rozhodující není formální označení, nýbrž faktická schopnost sdělení podporovat odbyt — tedy **objektivní účinek**, nikoli pouze subjektivní záměr zadavatele.
 
 **Sponzorování (odst. 4 a odst. 8)** je vůči reklamě subsidiárním pojmem: zákon se na ně použije, pokud výslovně nestanoví jinak (např. zákaz sponzorování tabákovými výrobci přeshraničních akcí podle § 3 odst. 1).
 
@@ -84,7 +84,7 @@ Pravidlo, že ustanovení zákona se vztahují i na sponzorování, neznamená a
 - *Komentované ustanovení:* § 1 odst. 2 (funkční definice reklamy čtyřmi kumulativními znaky) a § 1 odst. 5–7 (trojice subjektů).
 - *Související ustanovení téhož zákona:* § 2 odst. 1 písm. b) ve spojení s § 6b odst. 1 (odpovědnost za obsah); § 7a (dokumentační povinnost zadavatele); § 2 odst. 2 (srovnávací reklama, je-li v článku srovnání s konkurencí).
 - *Související předpisy:* § 420 OZ (pojem podnikatele a podnikatelské činnosti); § 4 a § 5 ZOS (skrytá reklama jako nekalá obchodní praktika — bod 11 přílohy 1 ZOS o placeném redakčním obsahu); § 2977 OZ (klamavá reklama).
-- *Judikatura:* NSS 5 As 39/2007 — rozhodující je faktická způsobilost sdělení podporovat odbyt (objektivní účinek), nikoli formální označení; NSS 6 As 285/2014 — i sdělení navenek neoznačené jako reklama může být reklamou, obsahuje-li propagační prvky nad rámec neutrální informace.
+- *Judikatura:* NSS 6 As 285/2014 — i sdělení navenek neoznačené jako reklama může být reklamou, obsahuje-li propagační prvky nad rámec neutrální informace.
 
 **4. Subsumpce.** Znak „forma sdělení" (prezentace) i „šíření komunikačním médiem" (počítačová síť) jsou naplněny. Sporný je znak „cíl podpory podnikatelské činnosti" — ten je však dán, prokáže-li se objednávka a úplata za umístění; objektivní účinek (odkaz na web, opakované jmenování projektu) svědčí o propagačním cíli. Developer je zadavatelem (objednal), portál zpracovatelem i šiřitelem (vytvořil a veřejně šíří). Znak „neoznačení" reklamu nevylučuje — naopak zakládá souběžně skrytou reklamu podle ZOS.
 
@@ -94,7 +94,7 @@ Pravidlo, že ustanovení zákona se vztahují i na sponzorování, neznamená a
 
 #### G. Protiargumenty a rizika
 
-- *Protiargument „jde o žurnalistiku chráněnou svobodou projevu" (čl. 17 LZPS).* Neutralizace: ekonomicky motivované, placené komerční sdělení požívá nižší ochrany než politický/zpravodajský projev; rozhodný je objektivní propagační účinek a úplatnost (NSS 5 As 39/2007).
+- *Protiargument „jde o žurnalistiku chráněnou svobodou projevu" (čl. 17 LZPS).* Neutralizace: ekonomicky motivované, placené komerční sdělení požívá nižší ochrany než politický/zpravodajský projev; rozhodný je objektivní propagační účinek a úplatnost.
 - *Protiargument „portál je jen pasivní platforma".* Neutralizace: zpracoval-li a veřejně šíří obsah, je zpracovatelem i šiřitelem (§ 1 odst. 6 a 7); pasivita hostingu se posuzuje jinak než aktivní tvorba obsahu.
 - *Slabé místo:* bez listinného důkazu o objednávce a úhradě je prokázání „cíle podpory podnikání" obtížné — riziko důkazní nouze leží na orgánu dozoru (s korektivem § 7b odst. 2 u nekalých praktik).
 
@@ -183,8 +183,6 @@ Výjimka pro **product placement** (umístění produktu) v audiovizuálních d�
 
 Tento zákaz aktivuje obec **nařízením v přenesené působnosti** podle § 11 odst. 1 zákona č. 128/2000 Sb. (obecní zřízení). Cílem je omezit tzv. „guerilla reklamu" (létáčkové akce, lepení plakátů, kreslení křídami) v historických centrech, na parcích a v dalších citlivých veřejných prostorech. Nařízení musí kumulovat parametry uvedené v odst. 5 — místa, dobu, média a popř. výjimky pro akce.
 
-ÚS v nálezu Pl. ÚS 35/06 (k nařízení města Františkovy Lázně) dovodil, že obec musí vymezení dostatečně přesně specifikovat (zákaz nemůže být příliš obecný) a musí respektovat **proporcionalitu** mezi ochranou veřejného pořádku a svobodou projevu (čl. 17 LZPS).
-
 **Písm. e) — reklama na zakázané hazardní hry**
 
 Vazba na zákon č. 186/2016 Sb., o hazardních hrách — zakázané jsou hazardní hry provozované bez povolení Ministerstva financí nebo v rozporu s ním (typicky reklama nelegálních zahraničních on-line kasin nemajících českou licenci). Pro reklamu na povolené hazardní hry platí zvláštní režim podle § 5j (viz dále).
@@ -220,7 +218,7 @@ Toto ustanovení je **klíčovým etickým filtrem** reklamy. Vyjmenovává neú
 | Motiv strachu | reklamy hrozící neštěstím, smrtí, nemocí |
 | Napadání politického přesvědčení | ofenzivní zobrazení politických názorů |
 
-Pojem **dobré mravy** se v české právní teorii pojímá objektivně (NSS 1 As 65/2009) — referenčním rámcem je obecně sdílené hodnotové cítění průměrného obyvatele, nikoli subjektivní pocit konkrétního recipienta. Současně je nutno respektovat **svobodu projevu** podle čl. 17 LZPS a omezení musí být přiměřená (proporcionalita).
+Pojem **dobré mravy** se v české právní teorii pojímá objektivně — referenčním rámcem je obecně sdílené hodnotové cítění průměrného obyvatele, nikoli subjektivní pocit konkrétního recipienta. Současně je nutno respektovat **svobodu projevu** podle čl. 17 LZPS a omezení musí být přiměřená (proporcionalita).
 
 Praxe RRTV i ÚS opakovaně řešily případy provokativních kampaní (Benetton, Diesel, různé erotické reklamy); pravidelný závěr zní, že ojedinělé estetické či vkusové výhrady nestačí — porušení musí dosahovat intenzity zásahu do důstojnosti nebo veřejného pořádku.
 
@@ -242,7 +240,7 @@ Doplňující procesně-obsahové meze pro obecní nařízení podle odst. 1 pí
 - *Komentované ustanovení:* § 2 odst. 1 písm. c) (opt-out u listinné reklamy), písm. d) a odst. 5 (obecní zákaz a jeho povinné náležitosti).
 - *Související ustanovení téhož zákona:* § 8 odst. 1 písm. b) a h) / § 8a odst. 1 písm. b) a c) (přestupky šiřitele); § 7 písm. i) (příslušnost krajského živnostenského úřadu); § 6b odst. 2 (identifikace zadavatele).
 - *Související předpisy:* § 11 odst. 1 a § 35 zákona č. 128/2000 Sb. (zmocnění k nařízení obce v přenesené působnosti); čl. 17 LZPS (svoboda projevu, proporcionalita); § 7 zákona č. 480/2004 Sb. (opt-in pro elektronickou reklamu — kontrast).
-- *Judikatura:* ÚS Pl. ÚS 35/06 (Františkovy Lázně) — obecní zákaz musí být dostatečně určitý a proporcionální; ÚS k mezím normotvorby obcí v přenesené působnosti (zákaz překročení zmocnění).
+- *Judikatura:* ÚS k mezím normotvorby obcí v přenesené působnosti (zákaz překročení zmocnění).
 
 **4. Subsumpce.** U písm. d) je znak „zákaz stanovený obcí" naplněn jen formálně — chybí kumulativní složky odst. 5 (doba, druhy médií). Nařízení je proto v rozporu se zmocněním a nepoužitelné jako podklad sankce. U písm. c) je znak „adresát dal předem jasně a srozumitelně najevo" naplněn nálepkou; vhození letáku tak zakládá přestupek bez ohledu na obsah letáku.
 
@@ -254,7 +252,7 @@ Doplňující procesně-obsahové meze pro obecní nařízení podle odst. 1 pí
 
 - *Protiargument „obecní nařízení je platné, dokud není zrušeno".* Neutralizace: i platné nařízení nelze aplikovat nad rámec zmocnění; správní orgán a soud posuzují soulad podzákonného předpisu se zákonem (čl. 95 Ústavy) a k překročení zmocnění přihlédnou.
 - *Protiargument „letáky jsou obecná informace, ne reklama".* Neutralizace: rozhoduje propagační cíl podle § 1 odst. 2; je-li dán, nálepka aktivuje zákaz písm. c) bez ohledu na „informační" rétoriku.
-- *Slabé místo:* hranice „dobrých mravů" (odst. 3) je hodnotově neurčitá; samotná vkusová výhrada nestačí — porušení musí dosáhnout intenzity zásahu do důstojnosti či veřejného pořádku (NSS 1 As 65/2009), což zvyšuje důkazní nároky.
+- *Slabé místo:* hranice „dobrých mravů" (odst. 3) je hodnotově neurčitá; samotná vkusová výhrada nestačí — porušení musí dosáhnout intenzity zásahu do důstojnosti či veřejného pořádku, což zvyšuje důkazní nároky.
 
 #### H. Praktický závěr
 
@@ -584,7 +582,7 @@ E-cigarety jsou současně regulovány v zákoně č. 65/2017 Sb., který stanov
 - *Komentované ustanovení:* § 3a odst. 1 (zákaz reklamy e-cigaret v online službách a tiskovinách s výjimkami pro profesní a třetizemní publikace), odst. 2 (zákaz přeshraničního sponzoringu).
 - *Související ustanovení téhož zákona:* § 8 odst. 1 písm. n) / § 8a odst. 1 písm. q) (přestupek šiřitele); § 1 odst. 3 (komunikační média vč. počítačových sítí); § 2c (ochrana nezletilých).
 - *Související předpisy:* čl. 20 odst. 5 směrnice 2014/40/EU (TPD II); § 32 odst. 3 zákona č. 231/2001 Sb. (zákaz v RTV); zákon č. 65/2017 Sb. (ochrana zdraví před návykovými látkami — zákaz prodeje nezletilým).
-- *Judikatura:* analogicky NSS 5 As 39/2007 (objektivní propagační účinek rozhoduje nad formálním označením); k pojmu „služby informační společnosti" výklad navazující na směrnici 2015/1535.
+- *Judikatura:* k pojmu „služby informační společnosti" výklad navazující na směrnici 2015/1535.
 
 **4. Subsumpce.** Znak „reklama, jejímž cílem/účinkem je propagace e-cigaret a náplní" je naplněn u banneru, newsletteru i inzerátu. Znak „šíření v online službách / tisku / tiskovinách" je naplněn. Výjimky se NEUPLATNÍ: nejde o publikaci určenou výlučně profesionálům v obchodu s e-cigaretami ani o třetizemní publikaci; jde o média určená laické veřejnosti.
 

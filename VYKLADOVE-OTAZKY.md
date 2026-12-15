@@ -142,7 +142,7 @@ Výslovně propojené místní komentáře nebo předpisové celky: ZOS 634/1992
 
 **Odpověď pro tento komentář.**
 Místní kapitoly výslovně zachycují například tyto otázky nebo námitky:
-- [Protiargument „jde o žurnalistiku chráněnou svobodou projevu" (čl. 17 LZPS). Neutralizace: ekonomicky motivované, placené komerční sdělení požívá nižší ochrany než politický/zpravodajský projev; rozhodný je objektivní propagační účinek a úplatnost (NSS 5 As 39/2007).](01-cely-zakon.md)
+- [Protiargument „jde o žurnalistiku chráněnou svobodou projevu" (čl. 17 LZPS). Neutralizace: ekonomicky motivované, placené komerční sdělení požívá nižší ochrany než politický/zpravodajský projev; rozhodný je objektivní propagační účinek a úplatnost.](01-cely-zakon.md)
 - [Protiargument „portál je jen pasivní platforma". Neutralizace: zpracoval-li a veřejně šíří obsah, je zpracovatelem i šiřitelem (§ 1 odst. 6 a 7); pasivita hostingu se posuzuje jinak než aktivní tvorba obsahu.](01-cely-zakon.md)
 - [Slabé místo: bez listinného důkazu o objednávce a úhradě je prokázání „cíle podpory podnikání" obtížné — riziko důkazní nouze leží na orgánu dozoru (s korektivem § 7b odst. 2 u nekalých praktik).](01-cely-zakon.md)
 - [Protiargument „obecní nařízení je platné, dokud není zrušeno". Neutralizace: i platné nařízení nelze aplikovat nad rámec zmocnění; správní orgán a soud posuzují soulad podzákonného předpisu se zákonem (čl. 95 Ústavy) a k překročení zmocnění přihlédnou.](01-cely-zakon.md)
