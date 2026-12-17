@@ -72,7 +72,7 @@ Jedna osoba může vykonávat více rolí současně: pokud zpracovatel zpracuje
 
 #### Sponzorování (odst. 8)
 
-Pravidlo, že ustanovení zákona se vztahují i na sponzorování, neznamená automatický přenos všech pravidel — některá ustanovení (zejména § 3 odst. 1 a § 3a odst. 2) výslovně sponzorování zakazují, jiná (§ 4) mlčí, a aplikace je proto závislá na výkladu konkrétního pravidla. NSS v rozsudku 6 As 285/2014 dovodil, že sponzorský vzkaz v televizním vysílání může být posouzen jako reklama, pokud obsahuje propagační prvky nad rámec pouhé identifikace sponzora.
+Pravidlo, že ustanovení zákona se vztahují i na sponzorování, neznamená automatický přenos všech pravidel — některá ustanovení (zejména § 3 odst. 1 a § 3a odst. 2) výslovně sponzorování zakazují, jiná (§ 4) mlčí, a aplikace je proto závislá na výkladu konkrétního pravidla. NSS v rozsudku ze dne 9. 11. 2006, č. j. 7 As 81/2005-79 (č. 1063/2007 Sb. NSS), k vysílání dovodil, že základním účelem sponzorování je vytvoření dobrého jména sponzora a že tam, kde by sponzorský vzkaz vybízel ke koupi určitého výrobku, by se již nejednalo o sponzorský vzkaz, nýbrž o reklamu (navazuje rozsudek NSS ze dne 8. 9. 2011, č. j. 7 As 11/2011-75, ECLI:CZ:NSS:2011:7.As.11.2011.75).
 
 #### F. Kazuistika
 
@@ -84,7 +84,7 @@ Pravidlo, že ustanovení zákona se vztahují i na sponzorování, neznamená a
 - *Komentované ustanovení:* § 1 odst. 2 (funkční definice reklamy čtyřmi kumulativními znaky) a § 1 odst. 5–7 (trojice subjektů).
 - *Související ustanovení téhož zákona:* § 2 odst. 1 písm. b) ve spojení s § 6b odst. 1 (odpovědnost za obsah); § 7a (dokumentační povinnost zadavatele); § 2 odst. 2 (srovnávací reklama, je-li v článku srovnání s konkurencí).
 - *Související předpisy:* § 420 OZ (pojem podnikatele a podnikatelské činnosti); § 4 a § 5 ZOS (skrytá reklama jako nekalá obchodní praktika — bod 11 přílohy 1 ZOS o placeném redakčním obsahu); § 2977 OZ (klamavá reklama).
-- *Judikatura:* NSS 6 As 285/2014 — i sdělení navenek neoznačené jako reklama může být reklamou, obsahuje-li propagační prvky nad rámec neutrální informace.
+- *Judikatura:* k rozlišení propagačního a neutrálního sdělení podle jeho účelu a vyznění srov. NSS 7 As 81/2005-79 (č. 1063/2007 Sb. NSS) a 7 As 11/2011-75 (sponzorský vzkaz, který vybízí ke koupi výrobku, je reklamou); že reklamou může být i sdělení navenek neoznačené jako reklama, plyne z funkční definice v § 1 odst. 2 ZRR.
 
 **4. Subsumpce.** Znak „forma sdělení" (prezentace) i „šíření komunikačním médiem" (počítačová síť) jsou naplněny. Sporný je znak „cíl podpory podnikatelské činnosti" — ten je však dán, prokáže-li se objednávka a úplata za umístění; objektivní účinek (odkaz na web, opakované jmenování projektu) svědčí o propagačním cíli. Developer je zadavatelem (objednal), portál zpracovatelem i šiřitelem (vytvořil a veřejně šíří). Znak „neoznačení" reklamu nevylučuje — naopak zakládá souběžně skrytou reklamu podle ZOS.
 
@@ -839,7 +839,7 @@ Veškeré informace v reklamě musí být v souladu se **souhrnem údajů o př�
 
 #### Racionální používání (odst. 5)
 
-Reklama musí podporovat **racionální farmakoterapii** — objektivní představení bez nadsázky. Vychází z čl. 87 odst. 3 směrnice 2001/83/ES. NSS opakovaně konstatoval (8 As 17/2007, 6 As 285/2014), že už mírné zveličení vlastností (např. „nejúčinnější", „rychle ulevuje", „bez nežádoucích účinků") naplňuje skutkovou podstatu porušení.
+Reklama musí podporovat **racionální farmakoterapii** — objektivní představení bez nadsázky. Vychází z čl. 87 odst. 3 směrnice 2001/83/ES. Z požadavku „bez přehánění jeho vlastností" lze dovodit, že i mírné zveličení vlastností (např. „nejúčinnější", „rychle ulevuje") může naplnit skutkovou podstatu porušení; tvrzení, že přípravek „nemá nežádoucí účinky", zakazuje u reklamy určené široké veřejnosti výslovně § 5a odst. 7 písm. b).
 
 #### F. Kazuistika
 
@@ -851,7 +851,7 @@ Reklama musí podporovat **racionální farmakoterapii** — objektivní předst
 - *Komentované ustanovení:* § 5 odst. 1 (rozšířený pojem reklamy vč. sponzorování setkání), odst. 3 (jen registrovaný HLP), odst. 4 (soulad se SmPC), odst. 5 (racionální používání bez přehánění).
 - *Související ustanovení téhož zákona:* § 5b (reklama vůči odborníkům, dary, pohoštění); § 6b (odpovědnost); § 8a odst. 2 písm. d), odst. 3 písm. d) (přestupky).
 - *Související předpisy:* čl. 86, 87 odst. 3 směrnice 2001/83/ES; zákon č. 378/2007 Sb. (registrace, SmPC); nařízení (ES) 726/2004 (centrální registrace).
-- *Judikatura:* NSS 8 As 17/2007 a 6 As 285/2014 — i mírné zveličení vlastností (superlativ) naplňuje porušení; soulad reklamy se SmPC se posuzuje doslova.
+- *Judikatura:* ověřená judikatura NSS k superlativům v reklamě na léčiva nebyla nalezena; závěr, že i mírné zveličení vlastností může naplnit porušení a že soulad se SmPC se posuzuje přísně, plyne z textu § 5 odst. 4 a 5.
 
 **4. Subsumpce.** Znak „informace odpovídající SmPC" (odst. 4) NENÍ naplněn — propagovaná indikace v SmPC chybí (off-label). Znak „bez přehánění" (odst. 5) NENÍ naplněn — superlativ „nejvyšší účinnost". Znak „registrovaný HLP" (odst. 3) je sice naplněn, ale propagace nad rámec registrované indikace jej fakticky obchází. Wellness víkend naplňuje znak „sponzorování setkání za účelem podpory předepisování" (odst. 1 písm. d/), navíc s nepřípustným rozšířením na rodinné příslušníky (vazba na § 5b odst. 5).
 
@@ -862,7 +862,7 @@ Reklama musí podporovat **racionální farmakoterapii** — objektivní předst
 #### G. Protiargumenty a rizika
 
 - *Protiargument „informujeme odborníky o nejnovějších poznatcích, ne propagujeme".* Neutralizace: § 5 odst. 1 zahrnuje veškerou činnost na podporu předepisování; informování o neschválené indikaci je reklamou nad rámec SmPC, tedy zakázané.
-- *Protiargument „superlativ je doložen studií".* Neutralizace: i doložené srovnání musí zůstat v mezích SmPC a nesmí přehánět (odst. 5); absolutní superlativ je typově rizikový (NSS 8 As 17/2007).
+- *Protiargument „superlativ je doložen studií".* Neutralizace: i doložené srovnání musí zůstat v mezích SmPC a nesmí přehánět (odst. 5); absolutní superlativ je typově rizikový.
 - *Slabé místo:* hranice mezi vědeckou informací a reklamou je v farmaceutickém marketingu sporná; bez pečlivé dokumentace souladu se SmPC a přiměřenosti pohoštění je obrana slabá — důkazní iniciativa leží na firmě.
 
 #### H. Praktický závěr
@@ -1004,7 +1004,7 @@ Tzv. **reminder advertising** — pouhé připomínání existence HLP — smí 
 - *Komentované ustanovení:* § 5a odst. 5 písm. d) (výzva ke čtení příbalové informace), odst. 7 písm. a) (zpochybnění potřeby lékaře), písm. b) (záruka účinků, bez vedlejších účinků), písm. f) (doporučení „odborníkem"/celebritou), písm. g) a h) (mimikry potraviny/„přírodní" záruka).
 - *Související ustanovení téhož zákona:* § 5 odst. 4 a 5 (soulad se SmPC, racionální používání); § 5a odst. 1, 2 (jen OTC, ne Rx); § 8a odst. 2 písm. d) (přestupek).
 - *Související předpisy:* čl. 87, 88, 90 směrnice 2001/83/ES; zákon č. 378/2007 Sb.
-- *Judikatura:* NSS 6 As 285/2014, 8 As 17/2007 — superlativy a tvrzení „bez vedlejších účinků" naplňují porušení; striktní výklad SÚKL u sloganů typu „garantujeme účinek".
+- *Judikatura:* ověřená judikatura nebyla nalezena; tvrzení o zaručených účincích nebo absenci nežádoucích účinků zakazuje přímo § 5a odst. 7 písm. b), superlativy dopadají pod zákaz přehánění vlastností (§ 5 odst. 5).
 
 **4. Subsumpce.** Znak „výzva ke čtení příbalové informace" (odst. 5 písm. d/) chybí → porušení. „Naznačení, že lékař není potřeba" (odst. 7 písm. a/) je naplněno otázkou „proč chodit k lékaři?". „Záruka účinků a absence vedlejších účinků" (písm. b/) je naplněna slovem „garantuji" a „bez vedlejších účinků". „Doporučení osobou s předpokládaným postavením" (písm. f/) je naplněno hercem v bílém plášti. „Mimikry doplňku/přírodní záruka" (písm. g/, h/) naplněna tvrzením o „přírodním doplňku".
 
@@ -1900,7 +1900,7 @@ Pouze obchodní název a ochranná známka.
 - *Komentované ustanovení:* § 5l odst. 1 (zákaz reklamy ZP/IVD určených jen pro zdravotnické pracovníky nebo na poukaz/žádanku vůči veřejnosti), odst. 3 (povinné prvky vč. výzvy k pročtení návodu), odst. 4 písm. a) (zpochybnění potřeby lékaře), písm. b) (záruka/bez rizik), písm. e) (doporučení celebrity).
 - *Související ustanovení téhož zákona:* § 5k (obecná pravidla ZP/IVD); § 5m (reklama vůči odborníkům); § 8a odst. 2 písm. d) (přestupek).
 - *Související předpisy:* čl. 7 nařízení (EU) 2017/746 (IVDR — zákaz klamavé prezentace); § 33 zákona č. 268/2014 Sb. (poukaz na ZP).
-- *Judikatura:* paralela s § 5a pro HLP (NSS 6 As 285/2014 — superlativy a záruky); výklad čl. 7 IVDR.
+- *Judikatura:* ověřená judikatura nebyla nalezena; lze vyjít z paralely s § 5a odst. 7 písm. b) pro HLP (zákaz naznačovat zaručené účinky a absenci nežádoucích účinků) a z čl. 7 IVDR.
 
 **4. Subsumpce.** Znak „ZP/IVD určený jen pro zdravotnické pracovníky" (odst. 1) je naplněn pokyny výrobce → reklama vůči veřejnosti je nepřípustná. Znak „výzva k pročtení návodu" (odst. 3) chybí. „Tvrzení o absenci rizik a zpochybnění potřeby lékaře" (odst. 4 písm. a/, b/) je naplněno. „Doporučení osobou s předpokládaným postavením" (písm. e/) je naplněno celebritou.
 
