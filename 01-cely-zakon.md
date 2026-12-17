@@ -220,7 +220,7 @@ Toto ustanovení je **klíčovým etickým filtrem** reklamy. Vyjmenovává neú
 
 Pojem **dobré mravy** se v české právní teorii pojímá objektivně — referenčním rámcem je obecně sdílené hodnotové cítění průměrného obyvatele, nikoli subjektivní pocit konkrétního recipienta. Současně je nutno respektovat **svobodu projevu** podle čl. 17 LZPS a omezení musí být přiměřená (proporcionalita).
 
-Praxe RRTV i ÚS opakovaně řešily případy provokativních kampaní (Benetton, Diesel, různé erotické reklamy); pravidelný závěr zní, že ojedinělé estetické či vkusové výhrady nestačí — porušení musí dosahovat intenzity zásahu do důstojnosti nebo veřejného pořádku.
+Ojedinělé estetické či vkusové výhrady k provokativním kampaním nestačí — rozhodující je, zda reklama dosahuje intenzity rozporu s dobrými mravy. Podle NSS ani reklama snižující lidskou důstojnost není v rozporu s § 2 odst. 3, pokud současně neodporuje dobrým mravům; reklama využívající téměř nahé ženské tělo jen k upoutání pozornosti na nesouvisející zboží však ženu staví do pozice sexuálního objektu, je diskriminační a dobrým mravům odporuje (NSS 8 As 202/2019-43).
 
 #### Ochrana zdraví, bezpečnosti a životního prostředí (odst. 4)
 
